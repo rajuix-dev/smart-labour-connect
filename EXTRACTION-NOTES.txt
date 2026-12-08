@@ -1,0 +1,4 @@
+Extracted from Smart-Labour-Connect-Separate-Project-Files.pdf.
+Source code and project structure were transcribed from the PDF without intentional logic changes.
+PDF text extraction can preserve visual line wraps as line breaks; inspect long wrapped lines if a build reports syntax errors.
+The source PDF describes this as a frontend demo using React + Vite, with sample data and no production backend integrations.
